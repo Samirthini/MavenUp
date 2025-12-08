@@ -16,10 +16,6 @@ import com.base.BaseClassModel;
 	    public static void main(String[] args) {
 	    	TestClassModel test = new TestClassModel();
 	        
-	        System.out.println("=================================================");
-	        System.out.println("SELENIUM AUTOMATION FRAMEWORK - TEST EXECUTION");
-	        System.out.println("=================================================\n");
-	        
 	        // Run all test methods
 	        test.testAmazon();
 	        test.testFlipkart();
@@ -34,9 +30,6 @@ import com.base.BaseClassModel;
 	        test.testDropdownOperations();
 	        test.testWaitMechanisms();
 	        
-	        System.out.println("\n=================================================");
-	        System.out.println("ALL TESTS COMPLETED SUCCESSFULLY");
-	        System.out.println("=================================================");
 	    }
 	    
 	    // ==================== AMAZON TEST CASES ====================
